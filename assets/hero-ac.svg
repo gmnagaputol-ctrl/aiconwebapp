@@ -1,0 +1,6 @@
+<svg viewBox='0 0 220 170' xmlns='http://www.w3.org/2000/svg' role='img'>
+<rect x='18' y='30' width='184' height='74' rx='20' fill='#eef7fd'/><rect x='18' y='30' width='184' height='74' rx='20' fill='none' stroke='#b7d9ec' stroke-width='3'/>
+<rect x='32' y='82' width='156' height='10' rx='5' fill='#00c2ff' opacity='.6'/><circle cx='176' cy='50' r='10' fill='#0b2436'/><text x='176' y='55' text-anchor='middle' font-family='Arial' font-size='11' font-weight='700' fill='#7dd3fc'>16°</text>
+<g transform='translate(52,54) scale(1)' stroke='#00a3e0' stroke-width='2.4' stroke-linecap='round'><path d='M0-11V11M-9.5-5.5L9.5 5.5M9.5-5.5L-9.5 5.5'/></g><path d='M58 118 q10 10 20 0 q10-10 20 0 M58 134 q10 10 20 0 q10-10 20 0' fill='none' stroke='#38bdf8' stroke-width='3' stroke-linecap='round' opacity='.75'/><path d='M118 118 q10 10 20 0 q10-10 20 0 M118 134 q10 10 20 0 q10-10 20 0' fill='none' stroke='#34f5c5' stroke-width='3' stroke-linecap='round' opacity='.75'/>
+<circle cx='110' cy='140' r='17' fill='none' stroke='#00c2ff' stroke-width='4'/><path d='M110 126v-6M110 166v-6M96 140h-6M130 140h-6M100 130l-4-4M120 154l4 4M120 130l4-4M100 154l-4 4' stroke='#7dd3fc' stroke-width='3' stroke-linecap='round'/>
+</svg>
